@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="es">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; base-uri 'self'; object-src 'none'; script-src 'self'; style-src 'self'; font-src 'self' data:; img-src 'self' data:; media-src 'self'; connect-src 'self'; frame-src 'none'; form-action 'self'; upgrade-insecure-requests">
+    <meta name="description" content="Revive partidas de ajedrez en el visor del Club de Ajedrez Osorno.">
+    <meta name="theme-color" content="#101719">
+    <link rel="canonical" href="https://clubajedrezosorno.cl/partidas.html">
+    <link rel="icon" href="logoclub.jpg" type="image/jpeg">
+    <link rel="stylesheet" href="partidas.css">
+    <title>Partidas — Club de Ajedrez Osorno</title>
+    <script src="data/partidas/vendor/pgn-parser-1.4.19.js" defer></script>
+    <script type="module" src="partidas.js"></script>
+</head>
+<body>
+    <div class="page-shell">
+        <header class="site-header">
+            <a class="brand" href="index.html" aria-label="Volver al sitio del Club de Ajedrez Osorno">
+                <img src="logoclub.jpg" alt="" width="48" height="48">
+                <span><strong>Club de Ajedrez Osorno</strong><small>Desde 1924 · Osorno, Chile</small></span>
+            </a>
+            <a class="back-link" href="index.html"><span aria-hidden="true">←</span> Volver al inicio</a>
+        </header>
+
+        <main>
+            <section class="page-intro" aria-labelledby="page-title">
+                <p class="eyebrow"><span class="eyebrow-mark" aria-hidden="true">♞</span> Archivo de partidas</p>
+                <div class="intro-copy">
+                    <h1 id="page-title">Cada jugada cuenta.</h1>
+                    <p>Explora partidas de demostración en el tablero del Club.</p>
+                </div>
+            </section>
+
+            <section class="viewer" aria-label="Visor de partidas">
+                <div class="viewer-topline">
+                    <div>
+                        <p class="section-kicker">Colección local</p>
+                        <label class="select-label" for="gameSelect">Partida</label>
+                        <select id="gameSelect" class="game-select" disabled>
+                            <option>Cargando partidas…</option>
+                        </select>
+                    </div>
+                    <p class="demo-badge"><span aria-hidden="true">●</span> Partidas de prueba</p>
+                </div>
+
+                <div class="game-meta" aria-live="polite">
+                    <div class="player-card player-white" id="whitePlayerCard">
+                        <span class="player-piece" aria-hidden="true">♔</span>
+                        <span class="player-copy"><small>Blancas</small><strong id="whiteName">—</strong></span>
+                        <span class="player-score" id="whiteScore"></span>
+                    </div>
+                    <div class="match-center">
+                        <span class="match-event" id="eventName">Demostración</span>
+                        <strong class="match-result" id="gameResult">*</strong>
+                        <span class="match-date" id="gameDate">Fecha no indicada</span>
+                    </div>
+                    <div class="player-card player-black" id="blackPlayerCard">
+                        <span class="player-piece" aria-hidden="true">♚</span>
+                        <span class="player-copy"><small>Negras</small><strong id="blackName">—</strong></span>
+                        <span class="player-score" id="blackScore"></span>
+                    </div>
+                </div>
+
+                <div class="play-area">
+                    <div class="board-column">
+                        <div class="board-caption">
+                            <span class="board-file-label">Club de Ajedrez Osorno</span>
+                            <span class="position-label" id="positionLabel">Posición inicial</span>
+                        </div>
+                        <div class="board-frame">
+                            <div class="chessboard" id="chessboard" role="group" aria-label="Tablero interactivo"></div>
+                        </div>
+                        <p class="board-hint" id="boardHint">Selecciona la pieza indicada y su destino para avanzar en la partida.</p>
+                        <div class="transport" role="group" aria-label="Controles de la partida">
+                            <button class="transport-button transport-edge" type="button" data-action="first" aria-label="Ir al inicio" title="Ir al inicio">|◀</button>
+                            <button class="transport-button" type="button" data-action="previous" aria-label="Jugada anterior" title="Jugada anterior">◀</button>
+                            <span class="transport-count" id="moveCount" aria-live="polite">0 / 0</span>
+                            <button class="transport-button transport-next" type="button" data-action="next" aria-label="Siguiente jugada" title="Siguiente jugada">▶</button>
+                            <button class="transport-button transport-edge" type="button" data-action="last" aria-label="Ir al final" title="Ir al final">▶|</button>
+                        </div>
+                        <div class="game-status" id="gameStatus" role="status" aria-live="polite">Cargando el archivo de partidas…</div>
+                    </div>
+
+                    <aside class="moves-panel" aria-labelledby="moves-title">
+                        <div class="moves-heading">
+                            <div><p class="section-kicker">Desarrollo</p><h2 id="moves-title">Jugadas</h2></div>
+                            <span class="moves-total" id="movesTotal">—</span>
+                        </div>
+                        <div class="moves-list" id="movesList" aria-label="Lista de jugadas"></div>
+                    </aside>
+                </div>
+                <footer class="viewer-footer"><span>♟</span> Partidas didácticas de prueba · Sin atribución a jugadores o torneos reales</footer>
+            </section>
+        </main>
+
+        <footer class="site-footer"><span>Club de Ajedrez Osorno</span><a href="https://clubajedrezosorno.cl/">clubajedrezosorno.cl</a></footer>
+    </div>
+</body>
+</html>
