@@ -4,7 +4,7 @@ const PGN_COLLECTIONS = [
     { label: 'Demostraciones del Club', path: 'data/partidas/partidas.pgn' },
 ];
 const PIECES = {
-    wk: '♔', wq: '♕', wr: '♖', wb: '♗', wn: '♘', wp: '♙',
+    wk: '♚', wq: '♛', wr: '♜', wb: '♝', wn: '♞', wp: '♟',
     bk: '♚', bq: '♛', br: '♜', bb: '♝', bn: '♞', bp: '♟',
 };
 const FILES = 'abcdefgh';
