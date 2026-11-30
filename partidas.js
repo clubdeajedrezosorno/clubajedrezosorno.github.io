@@ -4,8 +4,8 @@ const PGN_COLLECTIONS = [
     { label: 'Demostraciones del Club', path: 'data/partidas/partidas.pgn' },
 ];
 const PIECES = {
-    wk: '♚', wq: '♛', wr: '♜', wb: '♝', wn: '♞', wp: '♟',
-    bk: '♚', bq: '♛', br: '♜', bb: '♝', bn: '♞', bp: '♟',
+    wk: 'white-king', wq: 'white-queen', wr: 'white-rook', wb: 'white-bishop', wn: 'white-knight', wp: 'white-pawn',
+    bk: 'black-king', bq: 'black-queen', br: 'black-rook', bb: 'black-bishop', bn: 'black-knight', bp: 'black-pawn',
 };
 const FILES = 'abcdefgh';
 const RANKS = '87654321';
@@ -109,11 +109,15 @@ function renderBoard() {
         button.setAttribute('aria-label', `${square}, ${pieceName}`);
         button.setAttribute('aria-pressed', 'false');
         if (piece) {
-            const glyph = document.createElement('span');
-            glyph.className = `piece ${piece.color === 'w' ? 'white' : 'black'}`;
-            glyph.setAttribute('aria-hidden', 'true');
-            glyph.textContent = PIECES[`${piece.color}${piece.type}`];
-            button.append(glyph);
+            const illustration = document.createElementNS('http://www.w3.org/2000/svg', 'svg');
+            illustration.classList.add('piece');
+            illustration.setAttribute('viewBox', '0 0 100 100');
+            illustration.setAttribute('aria-hidden', 'true');
+            illustration.setAttribute('focusable', 'false');
+            const use = document.createElementNS('http://www.w3.org/2000/svg', 'use');
+            use.setAttribute('href', `data/partidas/piezas.svg#${PIECES[`${piece.color}${piece.type}`]}`);
+            illustration.append(use);
+            button.append(illustration);
         }
         if (column === 0 || row === 7) {
             const coordinate = document.createElement('span');
