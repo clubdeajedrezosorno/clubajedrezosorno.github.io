@@ -207,7 +207,17 @@ function updateMoveSelection() {
         if (isCurrent) button.setAttribute('aria-current', 'step');
         else button.removeAttribute('aria-current');
     });
-    elements.moves.querySelector('.move-button.current')?.scrollIntoView({ block: 'nearest' });
+    const currentMove = elements.moves.querySelector('.move-button.current');
+    if (currentMove) {
+        const listBounds = elements.moves.getBoundingClientRect();
+        const moveBounds = currentMove.getBoundingClientRect();
+        const moveTop = moveBounds.top - listBounds.top + elements.moves.scrollTop;
+        const moveBottom = moveTop + moveBounds.height;
+        if (moveTop < elements.moves.scrollTop) elements.moves.scrollTop = moveTop;
+        else if (moveBottom > elements.moves.scrollTop + elements.moves.clientHeight) {
+            elements.moves.scrollTop = moveBottom - elements.moves.clientHeight;
+        }
+    }
 }
 
 function setPlayerScore(result, color) {
@@ -269,6 +279,19 @@ document.querySelectorAll('[data-action]').forEach((button) => {
     });
 });
 elements.selector.addEventListener('change', () => showGame(Number(elements.selector.value)));
+
+document.addEventListener('keydown', (event) => {
+    if (!currentGame || event.altKey || event.ctrlKey || event.metaKey || event.repeat) return;
+    const target = event.target;
+    if (target instanceof Element && target.closest('input, textarea, select, [contenteditable]:not([contenteditable="false"]), [role="slider"], [role="combobox"], [role="listbox"]')) return;
+    if (event.key === 'ArrowLeft') {
+        event.preventDefault();
+        goToPly(currentPly - 1);
+    } else if (event.key === 'ArrowRight') {
+        event.preventDefault();
+        goToPly(currentPly + 1);
+    }
+});
 
 loadCollections().catch((error) => {
     showStatus(error.message || 'No se pudieron cargar las partidas.', true);
