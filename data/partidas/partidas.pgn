@@ -1,0 +1,26 @@
+[Event "Demostración local · Partida de prueba 1"]
+[Site "Partida sintética de prueba"]
+[Date "????.??.??"]
+[Round "-"]
+[White "Blancas de prueba 1"]
+[Black "Negras de prueba 1"]
+[Result "1-0"]
+
+1. e4 e5 2. Nf3 Nc6 3. Bb5 a6 4. Ba4 Nf6 5. O-O Be7 6. Re1 b5 7. Bb3 d6
+8. c3 O-O 9. h3 Nb8 10. d4 Nbd7 11. c4 c6 12. cxb5 axb5 13. Nc3 Bb7
+14. Bg5 b4 15. Nb1 c5 16. d5 Nxd5 17. Bxe7 Nxe7 18. Nbd2 Ng6 19. Nc4 Ra6
+20. a3 bxa3 21. Rxa3 Rxa3 22. bxa3 Nf6 23. Nxd6 Bc6 24. Ng5 Be8 25. Nxe8 Qxe8
+26. Qd6 h6 27. Nf3 Nxe4 28. Qd5 Nf6 29. Qxc5 1-0
+
+[Event "Demostración local · Partida de prueba 2"]
+[Site "Partida sintética de prueba"]
+[Date "????.??.??"]
+[Round "-"]
+[White "Blancas de prueba 2"]
+[Black "Negras de prueba 2"]
+[Result "0-1"]
+
+1. d4 d5 2. c4 e6 3. Nc3 Nf6 4. Bg5 Be7 5. e3 O-O 6. Nf3 h6 7. Bh4 b6
+8. cxd5 Nxd5 9. Bxe7 Qxe7 10. Nxd5 exd5 11. Rc1 Be6 12. Qa4 c5 13. Qa3 Rc8
+14. Bb5 a6 15. dxc5 bxc5 16. O-O Ra7 17. Be2 Nd7 18. Rfd1 Qf6 19. Nd4 Rb7
+20. Nxe6 fxe6 21. b3 Rb6 22. Qa5 Qb2 23. Bf3 Rb5 24. Qxa6 Rb6 25. Qxc8+ 0-1
