@@ -1657,42 +1657,41 @@
         });
     });
     
-    let votos = { Carlsen: 0, Gukesh: 0 };
+    const claveVotosMundial = 'votosMundialGukeshSindarov';
+    let votos = { Gukesh: 0, Sindarov: 0 };
     try {
-        const guardados = JSON.parse(localStorage.getItem('votosFavorito') || 'null');
+        const guardados = JSON.parse(localStorage.getItem(claveVotosMundial) || 'null');
         if (guardados && typeof guardados === 'object' && !Array.isArray(guardados)) {
-            const carlsen = Number.isSafeInteger(guardados.Carlsen) && guardados.Carlsen >= 0 ? guardados.Carlsen : 0;
-            const gukeshGuardado = guardados.Gukesh ?? guardados.Ding;
-            const gukesh = Number.isSafeInteger(gukeshGuardado) && gukeshGuardado >= 0 ? gukeshGuardado : 0;
-            votos = { Carlsen: carlsen, Gukesh: gukesh };
+            const gukesh = Number.isSafeInteger(guardados.Gukesh) && guardados.Gukesh >= 0 ? guardados.Gukesh : 0;
+            const sindarov = Number.isSafeInteger(guardados.Sindarov) && guardados.Sindarov >= 0 ? guardados.Sindarov : 0;
+            votos = { Gukesh: gukesh, Sindarov: sindarov };
         }
     } catch (error) {
         // Si el almacenamiento local está dañado o bloqueado, las votaciones comienzan en cero.
     }
     function actualizarBarras() {
-        const total = votos.Carlsen + votos.Gukesh;
-        const porcCarlsen = total === 0 ? 0 : (votos.Carlsen / total) * 100;
+        const total = votos.Gukesh + votos.Sindarov;
         const porcGukesh = total === 0 ? 0 : (votos.Gukesh / total) * 100;
-        const barraCarlsen = document.getElementById('barraCarlsen');
+        const porcSindarov = total === 0 ? 0 : (votos.Sindarov / total) * 100;
         const barraGukesh = document.getElementById('barraGukesh');
-        const porcCarlsenSpan = document.getElementById('porcCarlsen');
+        const barraSindarov = document.getElementById('barraSindarov');
         const porcGukeshSpan = document.getElementById('porcGukesh');
-        if (barraCarlsen) barraCarlsen.style.width = porcCarlsen + '%';
+        const porcSindarovSpan = document.getElementById('porcSindarov');
         if (barraGukesh) barraGukesh.style.width = porcGukesh + '%';
-        if (porcCarlsenSpan) porcCarlsenSpan.innerText = Math.round(porcCarlsen) + '%';
+        if (barraSindarov) barraSindarov.style.width = porcSindarov + '%';
         if (porcGukeshSpan) porcGukeshSpan.innerText = Math.round(porcGukesh) + '%';
+        if (porcSindarovSpan) porcSindarovSpan.innerText = Math.round(porcSindarov) + '%';
     }
     actualizarBarras();
     const votarBtn = document.getElementById('votarBtn');
     if (votarBtn) {
         votarBtn.addEventListener('click', () => {
-            const seleccion = document.querySelector('input[name="favorito"]:checked');
+            const seleccion = document.querySelector('input[name="mundialFavorito"]:checked');
             if (!seleccion) return;
             const valor = seleccion.value;
-            if (valor === 'Carlsen') votos.Carlsen++;
-            else if (valor === 'Gukesh') votos.Gukesh++;
-            delete votos.Ding;
-            try { localStorage.setItem('votosFavorito', JSON.stringify(votos)); } catch (error) { /* El voto se refleja en la página aunque no se pueda guardar. */ }
+            if (valor === 'Gukesh') votos.Gukesh++;
+            else if (valor === 'Sindarov') votos.Sindarov++;
+            try { localStorage.setItem(claveVotosMundial, JSON.stringify(votos)); } catch (error) { /* El voto se refleja en la página aunque no se pueda guardar. */ }
             actualizarBarras();
             alert('¡Gracias por tu voto!');
         });

@@ -974,6 +974,27 @@
             height: 2px;
             background: var(--gold);
         }
+        #foroPanel { animation: foro-panel-pulse 4.8s ease-in-out infinite; }
+        #foroPanel .online-header { animation: foro-title-pulse 4.8s ease-in-out infinite; }
+        @keyframes foro-panel-pulse {
+            0%, 100% { border-color: var(--line); box-shadow: var(--shadow-soft); }
+            50% { border-color: rgba(31,111,88,0.62); box-shadow: 0 0 0 1px rgba(31,111,88,0.12), 0 12px 34px rgba(0,0,0,0.28); }
+        }
+        @keyframes foro-title-pulse {
+            0%, 100% { opacity: 1; }
+            50% { opacity: .82; }
+        }
+        .poll-matchup-image {
+            display: block;
+            width: 100%;
+            max-height: 128px;
+            margin: 0 auto .8rem;
+            border: 1px solid rgba(31,111,88,0.38);
+            border-radius: 12px;
+            background: #0a1714;
+            object-fit: contain;
+        }
+        .poll-choice-name { font-weight: 750; }
         .tournament-block {
             border-radius: var(--radius);
             background: rgba(0,0,0,0.18);
@@ -2720,13 +2741,14 @@
             <div class="online-panel" id="foroPanel">
                 <div class="online-header"><i class="fas fa-comments"></i> Foro del Club</div>
                 <div class="encuesta">
-                    <p>¿Quién es tu favorito?</p>
-                    <label><input type="radio" name="favorito" value="Carlsen"> Magnus Carlsen</label>
-                    <label><input type="radio" name="favorito" value="Gukesh"> Gukesh</label>
+                    <img class="poll-matchup-image" src="media/gukesh-sindarov-mundial.jpg" alt="Gukesh Dommaraju y Javokhir Sindarov frente a frente" loading="lazy" decoding="async">
+                    <p>¿Quién ganará el Mundial?</p>
+                    <label><input type="radio" name="mundialFavorito" value="Gukesh"> <span class="poll-choice-name">Gukesh Dommaraju</span></label>
+                    <label><input type="radio" name="mundialFavorito" value="Sindarov"> <span class="poll-choice-name">Javokhir Sindarov</span></label>
                     <div><button id="votarBtn">Votar</button></div>
                     <div class="barra-container">
-                        <div class="barra-item"><span class="barra-label">Carlsen</span><span class="barra-fondo"><span id="barraCarlsen" class="barra-porcentaje"></span></span><span id="porcCarlsen" class="porcentaje-texto">0%</span></div>
                         <div class="barra-item"><span class="barra-label">Gukesh</span><span class="barra-fondo"><span id="barraGukesh" class="barra-porcentaje"></span></span><span id="porcGukesh" class="porcentaje-texto">0%</span></div>
+                        <div class="barra-item"><span class="barra-label">Sindarov</span><span class="barra-fondo"><span id="barraSindarov" class="barra-porcentaje"></span></span><span id="porcSindarov" class="porcentaje-texto">0%</span></div>
                     </div>
                 </div>
             </div>
