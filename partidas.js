@@ -2,7 +2,7 @@ import { Chess } from './data/partidas/vendor/chess-1.4.0.js';
 
 const PGN_COLLECTIONS = [
     { label: 'Demostraciones del Club', path: 'data/partidas/partidas.pgn' },
-    { label: 'Amigos y Ranco 7 · Tomás Novakovic vs. Jorge Castilla', path: 'data/partidas/lichess_study_amigos-y-ranco-7_tomas-novakovic-vs-jorge-castilla_by_GranTorre_2026.12.10.pgn' },
+    { label: 'Tomás Novakovic vs. Jorge Castilla', path: 'data/partidas/lichess_study_amigos-y-ranco-7_tomas-novakovic-vs-jorge-castilla_by_GranTorre_2026.12.10.pgn' },
 ];
 const PIECES = {
     wk: 'white-king', wq: 'white-queen', wr: 'white-rook', wb: 'white-bishop', wn: 'white-knight', wp: 'white-pawn',
@@ -85,7 +85,10 @@ async function loadCollections() {
     games.forEach((game, index) => {
         const option = document.createElement('option');
         option.value = String(index);
-        option.textContent = `${game.label} · ${game.headers.White || 'Blancas'} vs ${game.headers.Black || 'Negras'}`;
+        const white = game.headers.White || 'Blancas';
+        const black = game.headers.Black || 'Negras';
+        const matchup = `${white} vs ${black}`;
+        option.textContent = game.label === matchup ? matchup : `${game.label} · ${matchup}`;
         elements.selector.append(option);
     });
     elements.selector.disabled = false;
