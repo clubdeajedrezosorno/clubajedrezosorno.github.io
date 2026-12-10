@@ -2,6 +2,7 @@ import { Chess } from './data/partidas/vendor/chess-1.4.0.js';
 
 const PGN_COLLECTIONS = [
     { label: 'Demostraciones del Club', path: 'data/partidas/partidas.pgn' },
+    { label: 'Amigos y Ranco 7 · Tomás Novakovic vs. Jorge Castilla', path: 'data/partidas/amigos-y-ranco-7-tomas-novakovic-vs-jorge-castilla-2026-12-10.pgn' },
 ];
 const PIECES = {
     wk: 'white-king', wq: 'white-queen', wr: 'white-rook', wb: 'white-bishop', wn: 'white-knight', wp: 'white-pawn',
