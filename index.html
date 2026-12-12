@@ -30,73 +30,6 @@
         body { background: #000000; font-family: 'Inter', sans-serif; color: #e5e5e5; line-height: 1.45; }
         .site-container { max-width: 1400px; margin: 0 auto; background: #050505; box-shadow: 0 10px 30px rgba(0,0,0,0.8); border-radius: 0 0 24px 24px; animation: fadeIn 0.8s ease-out; overflow-x: hidden; }
         @keyframes fadeIn { from { opacity: 0; transform: translateY(20px); } to { opacity: 1; transform: translateY(0); } }
-        .event-splash {
-            position: fixed;
-            inset: 0;
-            z-index: 99999;
-            width: 100vw;
-            height: 100vh;
-            height: 100dvh;
-            overflow: hidden;
-            background: #050505;
-            opacity: 1;
-            transition: opacity 2s ease;
-            cursor: pointer;
-            isolation: isolate;
-        }
-        .event-splash.is-closing {
-            opacity: 0;
-            pointer-events: none;
-        }
-        .event-splash__picture,
-        .event-splash__image {
-            position: absolute;
-            inset: 0;
-            width: 100%;
-            height: 100%;
-            display: block;
-        }
-        .event-splash__image {
-            object-fit: contain;
-            object-position: center;
-            height: calc(100% - 4rem);
-            animation: none;
-        }
-        .event-splash__hint {
-            position: absolute;
-            z-index: 2;
-            left: 50%;
-            bottom: max(1.25rem, env(safe-area-inset-bottom));
-            transform: translateX(-50%);
-            width: min(92vw, 620px);
-            color: #fff3cf;
-            font-family: 'PT Serif', serif;
-            font-size: clamp(0.95rem, 2.2vw, 1.25rem);
-            font-style: italic;
-            text-align: center;
-            text-shadow: 0 2px 12px rgba(0,0,0,0.85);
-            animation: splashHintPulse 1.45s ease-in-out infinite;
-        }
-        .event-splash__hint i {
-            margin-right: 0.45rem;
-            color: #f0d77a;
-            font-size: 0.95em;
-        }
-        @keyframes splashHintPulse {
-            0%, 100% { opacity: 0.68; }
-            50% { opacity: 1; }
-        }
-        @media (max-width: 767px) {
-            .event-splash__image {
-                object-position: center;
-                animation: none;
-            }
-            .event-splash__hint {
-                bottom: max(1rem, env(safe-area-inset-bottom));
-                font-size: 0.98rem;
-            }
-        }
-        
         .top-header { 
             background: linear-gradient(135deg, #0a1f2b 0%, #0c2a3b 100%);
             padding: 1rem 1.5rem; 
@@ -2627,12 +2560,6 @@
         }    </style>
 </head>
 <body>
-<div id="clubSplash" class="event-splash" data-event-date="2026-12-11" role="dialog" aria-modal="true" aria-label="Afiche del 9.º Torneo Blitz del Club de Ajedrez Osorno" tabindex="0">
-    <picture class="event-splash__picture">
-        <img class="event-splash__image" src="media/8f713ac0-43b1-4c34-b56b-04046aa9c8ae.png" alt="Afiche del 9.º Blitz, Gran Último Blitz del Club de Ajedrez Osorno, 11 de diciembre de 2026" decoding="async" fetchpriority="high">
-    </picture>
-    <p class="event-splash__hint"><i class="fas fa-hand-pointer" aria-hidden="true"></i>Haz clic o toca la pantalla para continuar</p>
-</div>
 <div class="site-container">
     <div class="top-header">
         <div class="header-row">
@@ -2714,9 +2641,9 @@
                     <p>Lo más importante para socios, apoderados, jugadores y visitantes.</p>
                 </div>
                 <div class="spotlight-strip">
-                    <div class="spotlight-item"><div class="label">Copa Pontevedra · En juego</div><strong>Cada miércoles · 19:15</strong><span>La 4.ª ronda ya se disputó. El torneo continúa hasta el 2 de diciembre.</span><a class="bases-escolar-link" href="#noticia-copa-pontevedra-2026"><i class="fas fa-newspaper"></i> Leer en el blog</a></div>
+                    <div class="spotlight-item"><div class="label">Torneo de Ajedrez Komikan · Hoy</div><strong>3.ª edición · 16:00 hrs</strong><span>Encuentro en la sede social JJ.VV. N.º 16, Pedro Aguirre Cerda 950, Población Eleuterio Ramírez.</span></div>
                     <div class="spotlight-item"><div class="label">Campeones escolares</div><strong>Nicolás · Lucas · Martina · Laura</strong><span>Campeones Sub 8, Sub 10, Sub 12 y Sub 14 en la Escuela Carlo Condell.</span><a class="bases-escolar-link" href="#noticia-campeones-carlo-condell-2026"><i class="fas fa-newspaper"></i> Ver noticia</a></div>
-                    <div class="spotlight-item"><div class="label">8.º Blitz · 13 de noviembre</div><strong>Jornada realizada en Osorno</strong><span>Consulta los resultados oficiales y revive el torneo en una galería de 37 fotos.</span><a class="bases-escolar-link" href="https://s3.chess-results.com/tnr1538869.aspx?lan=1&SNode=S0" target="_blank" rel="noopener"><i class="fas fa-trophy"></i> Resultados</a><a class="bases-escolar-link" href="#noticia-octavo-blitz"><i class="fas fa-images"></i> Galería</a></div>
+                    <div class="spotlight-item"><div class="label">9.º Blitz · realizado</div><strong>Sergio Vera, campeón</strong><span>Germán y Felipe Vera completaron un podio padre e hijo; el club vivió una gran jornada con sala llena.</span><a class="bases-escolar-link" href="https://s3.chess-results.com/tnr1564030.aspx?lan=2&art=1&rd=6&SNode=S0" target="_blank" rel="noopener"><i class="fas fa-trophy"></i> Resultados</a><a class="bases-escolar-link" href="#noticia-noveno-blitz"><i class="fas fa-images"></i> Noticia y fotos</a></div>
                 </div>
             </section>
 
