@@ -916,7 +916,7 @@
             ? imagenesBlog.filter(imagen => imagen.closest('.blog-card') === tarjetaArticulo).map(imagen => ({
                 src: imagen.currentSrc || imagen.src,
                 alt: imagen.alt,
-                caption: esNoticiaPremilitar ? (imagen.closest('.blog-feature-image') ? 'Academia del Club de Ajedrez Osorno en el Liceo Premilitar' : imagen.alt) : ''
+                caption: esNoticiaPremilitar ? (imagen.closest('.blog-feature-image') ? 'Academia del Club de Ajedrez Osorno en el Liceo Premilitar' : imagen.alt) : tarjetaArticulo?.id === 'noticia-torneo-komikan-2026' ? imagen.alt : ''
             }))
             : [];
         const posicion = imagenesArticulo.findIndex(imagen => obtenerUrlImagen(imagen.src) === url);
