@@ -506,14 +506,14 @@
         { nombre: "Tomás Gebauer", img: "tomy-osorno.jpg", desc: "ELO FIDE 1533", enlace: "https://www.federacionchilenadeajedrez.cl/new/jugador/418/" },
         { nombre: "Franco Troncoso", img: "franco-ajedrez-osorno.jpg", desc: "ELO FIDE 1429", enlace: "https://www.federacionchilenadeajedrez.cl/new/jugador/151/" },
         { nombre: "Miguel Pacheco", img: "mighel.pacheco-osorno.jpg", desc: "ELO FIDE SR", enlace: "https://www.federacionchilenadeajedrez.cl/new/jugador/16058/" },
-        { nombre: "Carlos Quintramán Fernández", img: "carlos-club-ajedrez-osorno-calbuco.jpg", desc: "Sin ranking", enlace: "https://www.federacionchilenadeajedrez.cl/new/jugador/29146/" },
+        { nombre: "Carlos Quintramán Fernández", img: "junio/carlos -quintraman.jpeg", desc: "Sin ranking", enlace: "https://www.federacionchilenadeajedrez.cl/new/jugador/29146/" },
         { nombre: "Matías Andrade", img: "matias-ajedrez-osorno.jpg", desc: "Sin ranking", enlace: "https://www.federacionchilenadeajedrez.cl/new/jugador/5001/" },
-        { nombre: "Marcelo Rodríguez", img: "marcelo-ajedrez-club.jpg", desc: "Sin ranking", enlace: "https://www.federacionchilenadeajedrez.cl/new/jugador/32308/" },
+        { nombre: "Marcelo Rodríguez", img: "junio/marcelo-3232.jpeg", desc: "Sin ranking", enlace: "https://www.federacionchilenadeajedrez.cl/new/jugador/32308/" },
         { nombre: "Josefa Clerc Saldivia", img: "josefita-ajedrez-osorno.jpg", desc: "Sin ranking", enlace: "https://www.federacionchilenadeajedrez.cl/new/jugador/313/" },
         { nombre: "Juan Clerc", img: "juan-ajedrez-osorno-club.jpg", desc: "Sin ranking", enlace: "https://www.federacionchilenadeajedrez.cl/new/jugador/7793/" },
         { nombre: "Soraya Espinoza", img: "soraya-espinoza-ajedrez-osorno.jpg", desc: "Sin ranking", enlace: "https://www.federacionchilenadeajedrez.cl/new/jugador/11888/" },
         { nombre: "Mario Sepulveda Avello", img: "mario-ajedrez-club-osorno.jpg", desc: "Sin ranking", enlace: "https://www.federacionchilenadeajedrez.cl/new/jugador/10817/" },
-        { nombre: "Vicente Zarate Pradines", img: "vicente22-ajedrez-osorno.jpg", desc: "Sin ranking", enlace: "https://www.federacionchilenadeajedrez.cl/new/jugador/32096/" },
+        { nombre: "Vicente Zarate Pradines", img: "junio/6683f7ab-6f44-4b5c-847f-8be73b9ba5b9.jpg", desc: "Sin ranking", enlace: "https://www.federacionchilenadeajedrez.cl/new/jugador/32096/" },
         { nombre: "Joaquín Kaiser", img: "ad6341f4-11d5-4986-8466-15e2cd3beff3.jpg", desc: "Sin ranking", enlace: "#" },
         { nombre: "José Soto", img: "galeria-torneo-2026/Jose-soto9-ae1f-c3d4fddb8d46.jpg", desc: "Sin ranking", enlace: "#" },
         { nombre: "Isidora Villarroel", img: "media/isidora-villarroel-academia.png", desc: "Sin ranking", enlace: "#" },
@@ -541,18 +541,22 @@
     
     const promesasParaRanking = [
         { nombre: "Julián", img: "julian-osorno.jpeg", desc: "Sin ranking", enlace: "#" },
-        { nombre: "Carlos", img: "carlos-club-ajedrez-osorno-calbuco.jpg", desc: "Sin ranking", enlace: "#" },
+        
         { nombre: "Bastián Obando", img: "media/bastian-obando-club.jpg", desc: "Sin ranking", enlace: "#" },
         { nombre: "Mateo Martínez", img: "media/mateo-martinez2026-11-15 at 9.46.51 PM.jpeg", desc: "Sin ranking", enlace: "#" },
-        { nombre: "Maxi", img: "media/a8009847-33b8-4043-8cc9-5ac683ae6cc9.jpg", desc: "Sin ranking", enlace: "#" },
+        { nombre: "Maximiliano Gajardo", img: "media/a8009847-33b8-4043-8cc9-5ac683ae6cc9.jpg", desc: "Sin ranking", enlace: "#" },
         { nombre: "Benjamín", img: "benjamin-ajedrez-osorno.jpg", desc: "Sin ranking", enlace: "#" },
         { nombre: "Alonso", img: "alonso-ajedrez-osorno.jpg", desc: "Sin ranking", enlace: "#" },
         { nombre: "Fernando Villegas", img: "fernando-ajedrez-osorno.jpg", desc: "Sin ranking", enlace: "#" },
         { nombre: "Renato Conejeros", img: "renato-club-ajedrez-osorno.jpg", desc: "Sin ranking", enlace: "#" },
         { nombre: "Joaquín Kaiser", img: "ad6341f4-11d5-4986-8466-15e2cd3beff3.jpg", desc: "Sin ranking", enlace: "#" },
-        { nombre: "Aleli Zamorano", img: "junio/aleli-zamorano8-4fda-918d-c20f807bcd4b.jpg", desc: "Sin ranking", enlace: "#" },
+        { nombre: "Aleli Zamorano", img: "junio/aleli-zamorano-nitida.jpg", desc: "Sin ranking", enlace: "#" },
         { nombre: "Boris Zamorano", img: "junio/boris-222e1a8b4d2b.jpg", desc: "Sin ranking", enlace: "#" },
-        { nombre: "Adolfo Pereira", img: "junio/7efea9a8-f38f-48d7-ba5f-a9c5edd71c71.jpg", desc: "Sin ranking", enlace: "#" }
+        { nombre: "Adolfo Pereira", img: "junio/7efea9a8-f38f-48d7-ba5f-a9c5edd71c71.jpg", desc: "Sin ranking", enlace: "#" },
+        { nombre: "Misael Toledo", img: "junio/misael-toledo-4554.jpeg", desc: "Sin ranking", enlace: null },
+        { nombre: "Cristian Montiel", img: "junio/cristian-montiel-554.jpeg", desc: "Sin ranking", enlace: "https://www.federacionchilenadeajedrez.cl/new/jugador/34913/" },
+        { nombre: "Lincoyán Vidarte", img: "junio/vidarteulo.jpg", desc: "Sin ranking", enlace: "https://www.federacionchilenadeajedrez.cl/old/jugadores/" },
+        { nombre: "Matías Cabrera", img: "junio/matias cabrera.jpeg", desc: "Sin ranking", enlace: "https://www.federacionchilenadeajedrez.cl/new/jugador/34912/" }
     ];
     const nombresExistentes = rankingList.map(j => j.nombre.toLowerCase());
     promesasParaRanking.forEach(p => { if (!nombresExistentes.includes(p.nombre.toLowerCase())) rankingList.push(p); });
@@ -596,7 +600,7 @@
         { nombre: "Joaquín Kaiser", img: "ad6341f4-11d5-4986-8466-15e2cd3beff3.jpg", flag: "chile" },
         { nombre: "Renato Conejeros Moraga", img: "renato-club-ajedrez-osorno.jpg", flag: "chile" },
         { nombre: "Rosa Cárdenas", img: "rosa-cardenas-club-ajedrez-osorno.jpg", flag: "chile" },
-        { nombre: "Aleli Zamorano", img: "junio/aleli-zamorano8-4fda-918d-c20f807bcd4b.jpg", flag: "chile" },
+        { nombre: "Aleli Zamorano", img: "junio/aleli-zamorano-nitida.jpg", flag: "chile" },
         { nombre: "Boris Zamorano", img: "junio/boris-222e1a8b4d2b.jpg", flag: "chile" },
         { nombre: "Adolfo Pereira", img: "junio/7efea9a8-f38f-48d7-ba5f-a9c5edd71c71.jpg", flag: "chile" },
         { nombre: "Jorge Castilla", img: "media/castilla-jorge-2026-cademia.png", flag: "chile" },
@@ -1023,12 +1027,16 @@
             div.appendChild(marco);
             const titulo = document.createElement('h4');
             if (containerId === 'rankingGrid') {
-                const nombreLink = crearTexto('a', item.nombre || '', 'ranking-name-link');
-                const urlFederacion = urlBlogSegura(item.enlace, true) || 'https://www.federacionchilenadeajedrez.cl/ranking_jugadores/';
-                nombreLink.href = urlFederacion;
-                nombreLink.target = '_blank';
-                nombreLink.rel = 'noopener noreferrer';
-                titulo.appendChild(nombreLink);
+                if (item.enlace === null) {
+                    titulo.textContent = String(item.nombre || '');
+                } else {
+                    const nombreLink = crearTexto('a', item.nombre || '', 'ranking-name-link');
+                    const urlFederacion = urlBlogSegura(item.enlace, true) || 'https://www.federacionchilenadeajedrez.cl/ranking_jugadores/';
+                    nombreLink.href = urlFederacion;
+                    nombreLink.target = '_blank';
+                    nombreLink.rel = 'noopener noreferrer';
+                    titulo.appendChild(nombreLink);
+                }
             } else {
                 titulo.appendChild(document.createTextNode(String(item.nombre || '')));
             }
